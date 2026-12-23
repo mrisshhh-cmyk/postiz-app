@@ -1,14 +1,13 @@
 {
-	"name": "Postiz Dev Container",
-	"image": "localhost/postiz-devcontainer",
-	"features": {},
-	"customizations": {
-		"vscode": {
-			"settings": {},
-			"extensions": []
-		}
-	},
-	"forwardPorts": ["4200:4200", "3000:3000"],
-	"mounts": ["source=/apps,destination=/apps/dist/,type=bind,consistency=cached"]
+  "name": "Postiz Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:1-22-bookworm",
+  "features": {},
+  "customizations": {
+    "vscode": {
+      "settings": {},
+      "extensions": []
+    }
+  },
+  "forwardPorts": [3000, 3001, 4200],
+  "postCreateCommand": "corepack enable && corepack prepare pnpm@10.6.1 --activate"
 }
-
