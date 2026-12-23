@@ -1,6 +1,6 @@
 {
   "name": "Postiz Dev Container",
-  "image": "node:22-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {},
   "customizations": {
     "vscode": {
@@ -8,6 +8,6 @@
       "extensions": []
     }
   },
-  "forwardPorts": [3000, 3001, 4200],
+  "forwardPorts": [3000, 3001, 4200, 4007],
   "postCreateCommand": "corepack enable && corepack prepare pnpm@10.6.1 --activate"
 }
